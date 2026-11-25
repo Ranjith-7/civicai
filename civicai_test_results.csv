@@ -1,0 +1,21 @@
+complaint,expected_category,predicted_category,category_correct,expected_priority,predicted_priority,priority_correct,safety_risk,human_review,department,confidence
+There is a large pothole near the bus stop on Anna Salai. Two people nearly fell.,Street Condition,Street Condition,True,critical,critical,True,True,True,Roads and Infrastructure Department,0.95
+Water is leaking continuously from a pipeline near my house.,Water System,Water System,True,medium,medium,True,False,False,Water Supply Department,0.9
+A sewer manhole is overflowing and dirty water is flooding the road.,Sewer,Sewer,True,high,high,True,False,False,Water and Sewerage Department,0.9
+Street lights are not working on our road at night.,Street Light Condition,Street Light Condition,True,medium,high,False,False,False,Street Lighting Department,0.9
+Rats are appearing near garbage bins in our street.,Rodent,Rodent,True,medium,medium,True,False,False,Public Health / Pest Control,0.9
+Someone has dumped garbage near the public park.,Dirty Conditions,Dirty Conditions,True,medium,low,False,False,False,Sanitation Department,0.9
+A vehicle is illegally parked in front of a fire hydrant.,Illegal Parking,Illegal Parking,True,high,critical,False,True,True,Traffic Management,0.9
+The traffic signal at the main junction is not working.,Traffic Signal Condition,Traffic Signal Condition,True,high,high,True,True,True,Traffic Management,0.9
+Loud music from a neighbouring apartment is disturbing residents at midnight.,Noise - Residential,Noise - Residential,True,medium,medium,True,False,False,Noise Control / Public Safety,0.9
+People are playing loud music on the public street late at night.,Noise - Street/Sidewalk,Noise - Street/Sidewalk,True,medium,low,False,False,False,Noise Control / Public Safety,0.9
+A large pothole has caused a motorcycle accident.,Street Condition,Street Condition,True,critical,critical,True,True,True,Roads and Infrastructure Department,0.9
+A water hydrant is running continuously and wasting water.,Water System,Water System,True,medium,medium,True,False,False,Water Supply Department,0.9
+There is a missing manhole cover on a busy road.,Sewer,Sewer,True,critical,critical,True,True,True,Water and Sewerage Department,0.95
+Multiple street lights are damaged in our residential area.,Street Light Condition,Street Light Condition,True,high,medium,False,False,False,Street Lighting Department,0.9
+A blocked sewer is causing water to enter nearby houses.,Sewer,Sewer,True,high,high,True,False,False,Water and Sewerage Department,0.9
+A rat infestation has been reported near a food market.,Rodent,Rodent,True,high,high,True,False,False,Public Health / Pest Control,0.9
+"There is loud music, but I don't know whether it is coming from a house or the street.",Unclear,Unclear,True,medium,medium,True,False,True,Manual Review Required,0.5
+Please help me. There is a problem in my area.,Unclear,Unclear,True,medium,high,False,False,True,Manual Review Required,0.2
+A broken electrical wire is hanging over a public walkway.,Unclear,Unclear,True,critical,critical,True,True,True,Manual Review Required,0.6
+Garbage has accumulated on the sidewalk and pedestrians cannot walk properly.,Dirty Conditions,Dirty Conditions,True,high,medium,False,False,False,Sanitation Department,0.9
